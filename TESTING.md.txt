@@ -1,0 +1,36 @@
+# Manual Test Cases
+
+## Test Case 1: Add Task
+- Enter text in input
+- Click Add Task
+Expected: Task appears in list
+
+## Test Case 2: Empty Input
+- Leave input blank
+- Click Add Task
+Expected: Alert appears
+
+## Test Case 3: Delete Task
+- Add task
+- Click Delete
+Expected: Task is removed
+
+## Test Case 4: Mark Completed
+- Add task
+- Click checkbox
+Expected: Text becomes strike-through
+
+## Test Case 5: Filter - Completed
+- Add tasks
+- Mark some completed
+- Click Completed filter
+Expected: Only completed tasks show
+
+## Test Case 6: Filter - Pending
+- Click Pending filter
+Expected: Only uncompleted tasks show
+
+## Test Case 7: Persistence
+- Add tasks
+- Refresh page
+Expected: Tasks remain saved

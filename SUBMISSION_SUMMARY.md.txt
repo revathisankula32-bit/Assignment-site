@@ -1,0 +1,19 @@
+## Approach
+
+This project was built using a spec-driven approach.
+
+1. Designed core workflow (Add / Delete / Complete tasks).
+2. Implemented persistence using localStorage.
+3. Added filtering feature to improve usability.
+4. Created manual test plan to validate workflows and edge cases.
+5. Structured project for clarity and maintainability.
+
+## Tools Used
+- VS Code
+- Browser DevTools
+- Code generation assistance for structure and refactoring
+
+## Key Considerations
+- Clear separation of rendering and storage logic
+- Re-rendering based on filter state
+- Data stored in structured JSON format
